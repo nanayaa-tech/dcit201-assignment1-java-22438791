@@ -197,6 +197,10 @@ This happens because an abstract class cannot be used to create objects directly
 The Notification class contains an abstract send() method that must be implemented by its subclasses, such as SMSNotification, EmailNotification and PushNotification.
 Therefore, objects should be created from the concrete subclasses instead of the abstract Notification class.
 
+Difference between an abstract class and an interface:
+An abstract class can contain instance variables, constructors, concrete methods and abstract methods while An interface defines a contract that implementing classes must follow.
+
+
 Why Notification is an abstract class while Schedulable is an interface? 
 Notification is an abstract class because all notification types share common properties and behaviour, such as recipient, message and getDetails(). It provides a common foundation for SMSNotification, EmailNotification and PushNotification.
 
