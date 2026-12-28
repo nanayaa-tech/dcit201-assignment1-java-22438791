@@ -1,5 +1,5 @@
 Ofei Sally Asor Nana Yaa - 22438791
-
+Link to public repository:https://github.com/nanayaa-tech/dcit201-assignment1-java-22438791.git
 
 *Question 1 - Encapsulation (Mobile Money Wallet)*
 
