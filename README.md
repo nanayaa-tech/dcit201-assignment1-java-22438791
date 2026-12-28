@@ -210,4 +210,4 @@ SMSNotification and EmailNotification implement Schedulable because they support
 
 Therefore, the abstract class provides shared data and behaviour, while the interface defines a contract for optional scheduling functionality.
 
-I used an AI tool, ChatGPT, to  explain the codes to use and how to use them.
+I used an AI tool, ChatGPT, to help explain the codes to use and how to use them, and checked if some codes i used were correct.
